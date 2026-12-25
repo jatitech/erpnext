@@ -1,0 +1,17 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": true
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledPlugins": {
+    "pyright-lsp@claude-plugins-official": true,
+    "understand-anything@understand-anything": true,
+    "pstack@cursor-plugins": true
+  },
+  "outputStyle": "Proactive"
+}
