@@ -1,0 +1,5 @@
+# Rebuilt by the Understand-Anything plugin; only the published graph is tracked.
+.trash-*/
+cache/
+intermediate/
+tmp/
