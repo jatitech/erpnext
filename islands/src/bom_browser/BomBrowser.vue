@@ -1,6 +1,6 @@
 <script setup>
 import { computed, watch } from "vue";
-import { Link } from "@framework/ui";
+import Link from "@framework/ui/components/Link/Link.vue";
 import { useHost } from "@framework/ui/island";
 
 import BomView from "./BomView.vue";

@@ -18,7 +18,7 @@ watch(
 	running,
 	(value) => {
 		if (!value) return;
-		list.value?.closest("[data-reka-scroll-area-viewport]")?.scrollTo({ top: 0, behavior: "smooth" });
+		list.value?.closest("[data-slot='scroll-area-viewport']")?.scrollTo({ top: 0, behavior: "smooth" });
 	},
 	{ flush: "post" }
 );
