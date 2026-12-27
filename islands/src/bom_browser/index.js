@@ -2,6 +2,7 @@ import { setConfig } from "frappe-ui";
 import { mountVueIsland } from "@framework/ui/island";
 
 import BomBrowser from "./BomBrowser.vue";
+import "../popover.css";
 
 // frappe-ui reads the CSRF token from `window.csrf_token`, which desk does not set. The BOM
 // filter is framework's Link field, and it posts its search, so it needs desk's token.
